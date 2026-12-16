@@ -8,7 +8,7 @@ const experiences = [
     role: "Software Engineer Intern EHFS Division",
     org: "PT Sinar Mas Agro Resources and Technology Tbk",
     logo: "/sinarmas_icon.png",
-    period: "Agustus 2026 — sekarang",
+    period: "Agustus — November 2026",
     desc: "Fokus pada pembangunan aplikasi berbasis web untuk memudahkan proses input data pekerja. Menggunakan Apache, PHP, dan Microsoft SQL Server. "
   },
   {
